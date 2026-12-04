@@ -1,0 +1,823 @@
+# Books I still want to read, grouped by theme (rendered on te-lezen.md).
+# Once read: delete it here and add a review to boeken.md.
+# Covers are looked up by title in covers.json.
+
+- theme: Fiction & Literature
+  books:
+    - {title: "Narcissus and Goldmund", author: "Hermann Hesse"}
+    - {title: "Death on Credit", author: "Louis-Ferdinand Céline"}
+    - {title: "The Radetzky March", author: "Joseph Roth"}
+    - {title: "Middlemarch", author: "George Eliot"}
+    - {title: "The Count of Monte Cristo", author: "Alexandre Dumas"}
+    - {title: "Augustus", author: "John Williams"}
+    - {title: "Butcher's Crossing", author: "John Williams"}
+    - {title: "The Name of the Rose", author: "Umberto Eco"}
+    - {title: "Foucault's Pendulum", author: "Umberto Eco"}
+    - {title: "Invisible Cities", author: "Italo Calvino"}
+    - {title: "The Bridge on the Drina", author: "Ivo Andrić"}
+    - {title: "Independent People", author: "Halldór Laxness"}
+    - {title: "The General in His Labyrinth", author: "Gabriel García Márquez"}
+    - {title: "Odessa Stories", author: "Isaac Babel"}
+    - {title: "Master and Man", author: "Leo Tolstoy"}
+    - {title: "The Captain's Daughter", author: "Alexander Pushkin"}
+    - {title: "Tristram Shandy", author: "Laurence Sterne"}
+    - {title: "The Betrothed", author: "Alessandro Manzoni"}
+    - {title: "The Odyssey", author: "Homer"}
+    - {title: "Of Human Bondage", author: "W. Somerset Maugham"}
+    - {title: "Between the Acts", author: "Virginia Woolf"}
+    - {title: "A Handful of Dust", author: "Evelyn Waugh"}
+    - {title: "I, Claudius", author: "Robert Graves"}
+    - {title: "Arch of Triumph", author: "Erich Maria Remarque"}
+    - {title: "Het stadswapen", author: "Franz Kafka"}
+    - {title: "Villa des Roses", author: "Willem Elsschot"}
+    - {title: "De kelner en de levenden", author: "Simon Vestdijk"}
+    - {title: "De Effingers", author: "Gabriele Tergit"}
+    - {title: "Kairos", author: "Jenny Erpenbeck"}
+    - {title: "De encyclopedie van de doden", author: "Danilo Kiš"}
+    - {title: "Belle de Jour", author: "Joseph Kessel"}
+    - {title: "Flaubert's Parrot", author: "Julian Barnes"}
+    - {title: "Elizabeth Costello", author: "J.M. Coetzee"}
+    - {title: "Buiten de wereld", author: "Karl Ove Knausgård"}
+    - {title: "De bekeerlinge", author: "Stefan Hertmans"}
+    - {title: "Yoga", author: "Emmanuel Carrère"}
+    - {title: "Double Blind", author: "Edward St Aubyn"}
+    - {title: "The MANIAC", author: "Benjamín Labatut"}
+    - {title: "M: Son of the Century", author: "Antonio Scurati"}
+    - {title: "Lustrum and Dictator", author: "Robert Harris"}
+    - {title: "Gates of Fire", author: "Steven Pressfield"}
+    - {title: "The Secret History", author: "Donna Tartt"}
+    - {title: "A Little Life", author: "Hanya Yanagihara"}
+    - {title: "Tomorrow, and Tomorrow, and Tomorrow", author: "Gabrielle Zevin"}
+    - {title: "Caledonian Road", author: "Andrew O'Hagan"}
+    - {title: "A Gentleman in Moscow", author: "Amor Towles"}
+    - {title: "The Overstory", author: "Richard Powers"}
+    - {title: "Mating", author: "Norman Rush"}
+    - {title: "Come Rain or Come Shine", author: "Kazuo Ishiguro"}
+    - {title: "The Shepherd's Hut", author: "Tim Winton"}
+    - {title: "Wildlife", author: "Richard Ford"}
+    - {title: "The Hunters", author: "James Salter"}
+    - {title: "True Grit", author: "Charles Portis"}
+    - {title: "To Kill a Mockingbird", author: "Harper Lee"}
+    - {title: "The Heart Is a Lonely Hunter", author: "Carson McCullers"}
+    - {title: "All the King's Men", author: "Robert Penn Warren"}
+    - {title: "In Cold Blood", author: "Truman Capote"}
+    - {title: "Cat's Cradle", author: "Kurt Vonnegut"}
+    - {title: "The Old Man and the Sea", author: "Ernest Hemingway"}
+    - {title: "The Things They Carried", author: "Tim O'Brien"}
+    - {title: "The Dharma Bums", author: "Jack Kerouac"}
+    - {title: "American Pastoral", author: "Philip Roth"}
+    - {title: "The Plot Against America", author: "Philip Roth"}
+    - {title: "Nemesis", author: "Philip Roth"}
+    - {title: "The Quiet American", author: "Graham Greene"}
+    - {title: "A Perfect Spy", author: "John le Carré"}
+    - {title: "Typhoon and Other Stories", author: "Joseph Conrad"}
+    - {title: "The Good Earth", author: "Pearl S. Buck"}
+    - {title: "In the Time of the Butterflies", author: "Julia Alvarez"}
+    - {title: "The Clan of the Cave Bear", author: "Jean M. Auel"}
+    - {title: "Ishmael", author: "Daniel Quinn"}
+    - {title: "Flatland", author: "Edwin A. Abbott"}
+    - {title: "Venus in Furs", author: "Leopold von Sacher-Masoch"}
+    - {title: "Op een andere planeet kunnen ze me redden", author: "Lieke Marsman"}
+    - {title: "Poems", author: "Michel Houellebecq"}
+    - {title: "11/22/63", author: "Stephen King"}
+    - {title: "Under the Dome", author: "Stephen King"}
+    - {title: "It", author: "Stephen King"}
+    - {title: "De gedachtenapotheek"}
+    - {title: "Ivoren wachters"}
+
+- theme: Science Fiction
+  books:
+    - {title: "The Left Hand of Darkness", author: "Ursula K. Le Guin"}
+    - {title: "The Dispossessed", author: "Ursula K. Le Guin"}
+    - {title: "Rocannon's World", author: "Ursula K. Le Guin"}
+    - {title: "The Ones Who Walk Away from Omelas", author: "Ursula K. Le Guin"}
+    - {title: "A Deepness in the Sky", author: "Vernor Vinge"}
+    - {title: "House of Suns", author: "Alastair Reynolds"}
+    - {title: "Rendezvous with Rama", author: "Arthur C. Clarke"}
+    - {title: "Ender's Game", author: "Orson Scott Card"}
+    - {title: "The Expanse", author: "James S.A. Corey"}
+    - {title: "Project Hail Mary", author: "Andy Weir"}
+    - {title: "Aurora", author: "Kim Stanley Robinson"}
+    - {title: "The Ministry for the Future", author: "Kim Stanley Robinson"}
+    - {title: "To Hold Up the Sky", author: "Cixin Liu"}
+    - {title: "Broken Stars", author: "Ken Liu (ed.)"}
+    - {title: "The Paper Menagerie", author: "Ken Liu"}
+    - {title: "Vagabonds", author: "Hao Jingfang"}
+    - {title: "Exhalation", author: "Ted Chiang"}
+    - {title: "Darwin's Radio", author: "Greg Bear"}
+    - {title: "The Forge of God", author: "Greg Bear"}
+    - {title: "Dinosaur Summer", author: "Greg Bear"}
+    - {title: "Pavane", author: "Keith Roberts"}
+    - {title: "The Calculating Stars", author: "Mary Robinette Kowal"}
+    - {title: "Goldilocks", author: "Laura Lam"}
+    - {title: "Providence", author: "Max Barry"}
+    - {title: "Twelve Tomorrows", author: "MIT Technology Review"}
+    - {title: "Sphere", author: "Michael Crichton"}
+    - {title: "The Andromeda Strain", author: "Michael Crichton"}
+    - {title: "Jurassic Park", author: "Michael Crichton"}
+
+- theme: History & Biography
+  books:
+    - {title: "The Mind of Napoleon", author: "J. Christopher Herold", note: "Recommended by Sam Altman."}
+    - {title: "Napoleon in His Own Words", author: "Jules Bertaut"}
+    - {title: "Napoleon", author: "Jacques Presser"}
+    - {title: "The Age of Napoleon", author: "Will & Ariel Durant"}
+    - {title: "The Eighteenth Brumaire of Louis Bonaparte", author: "Karl Marx"}
+    - {title: "The Making of Europe", author: "Robert Bartlett", note: "Recommended by Paul Graham."}
+    - {title: "Dominion", author: "Tom Holland"}
+    - {title: "Persian Fire", author: "Tom Holland"}
+    - {title: "The Histories", author: "Herodotus, translated by Tom Holland"}
+    - {title: "History of the Peloponnesian War", author: "Thucydides"}
+    - {title: "Rome's Last Citizen", author: "Rob Goodman & Jimmy Soni"}
+    - {title: "Tyrant", author: "Stephen Greenblatt"}
+    - {title: "Magnificent Rebels", author: "Andrea Wulf"}
+    - {title: "The Invention of Nature", author: "Andrea Wulf"}
+    - {title: "The Florentines", author: "Paul Strathern"}
+    - {title: "Christendom Destroyed", author: "Mark Greengrass"}
+    - {title: "Reformation: Europe's House Divided", author: "Diarmaid MacCulloch"}
+    - {title: "Divided by Faith", author: "Benjamin J. Kaplan"}
+    - {title: "Medieval Technology and Social Change", author: "Lynn White Jr."}
+    - {title: "Moorish Spain", author: "Richard Fletcher"}
+    - {title: "The English and Their History", author: "Robert Tombs"}
+    - {title: "The Rise and Fall of the British Nation", author: "David Edgerton"}
+    - {title: "The Rise of the Western World", author: "Douglass North & Robert Thomas"}
+    - {title: "The Wealth and Poverty of Nations", author: "David Landes"}
+    - {title: "After Tamerlane", author: "John Darwin"}
+    - {title: "War and Peace and War", author: "Peter Turchin"}
+    - {title: "The Great Leveler", author: "Walter Scheidel"}
+    - {title: "Against the Grain", author: "James C. Scott"}
+    - {title: "1491", author: "Charles C. Mann"}
+    - {title: "The World the Plague Made", author: "James Belich"}
+    - {title: "Papyrus", author: "Irene Vallejo"}
+    - {title: "Fifteen Decisive Battles of the World", author: "Edward Creasy"}
+    - {title: "War: How Conflict Shaped Us", author: "Margaret MacMillan"}
+    - {title: "Land of Tears", author: "Robert Harms"}
+    - {title: "The American Slave Coast", author: "Ned & Constance Sublette"}
+    - {title: "Last Call", author: "Daniel Okrent"}
+    - {title: "The Gangs of New York", author: "Herbert Asbury"}
+    - {title: "The Westies", author: "T.J. English"}
+    - {title: "ZeroZeroZero", author: "Roberto Saviano"}
+    - {title: "Shah of Shahs", author: "Ryszard Kapuściński"}
+    - {title: "From Third World to First", author: "Lee Kuan Yew"}
+    - {title: "Inventing Japan", author: "Ian Buruma"}
+    - {title: "Februari 1933", author: "Uwe Wittstock"}
+    - {title: "Berlin in Lights", author: "Harry Kessler"}
+    - {title: "Guilty Men", author: "\"Cato\""}
+    - {title: "The German Generals Talk", author: "B.H. Liddell Hart"}
+    - {title: "Albert Speer: His Battle with Truth", author: "Gitta Sereny"}
+    - {title: "Skorzeny", author: "Stuart Smith"}
+    - {title: "The Ratline", author: "Philippe Sands"}
+    - {title: "Operation Paperclip", author: "Annie Jacobsen"}
+    - {title: "Nuclear War: A Scenario", author: "Annie Jacobsen"}
+    - {title: "Freedom's Forge", author: "Arthur Herman"}
+    - {title: "How the War Was Won", author: "Phillips Payson O'Brien"}
+    - {title: "Scientists Against Time", author: "James Phinney Baxter"}
+    - {title: "Now It Can Be Told", author: "Leslie Groves"}
+    - {title: "Dark Sun", author: "Richard Rhodes"}
+    - {title: "Blind Man's Bluff", author: "Sherry Sontag & Christopher Drew"}
+    - {title: "Nine Lives", author: "Aimen Dean"}
+    - {title: "The Men Who Stare at Goats", author: "Jon Ronson"}
+    - {title: "Unbroken", author: "Laura Hillenbrand"}
+    - {title: "America's Forgotten Pandemic", author: "Alfred W. Crosby"}
+    - {title: "The Path Between the Seas", author: "David McCullough"}
+    - {title: "The Great Bridge", author: "David McCullough"}
+    - {title: "Never at Rest", author: "Richard Westfall"}
+    - {title: "Isaac Newton", author: "James Gleick"}
+    - {title: "Subtle Is the Lord", author: "Abraham Pais"}
+    - {title: "The Man from the Future", author: "Ananyo Bhattacharya"}
+    - {title: "A Mind at Play", author: "Jimmy Soni & Rob Goodman"}
+    - {title: "The Autobiography of Charles Darwin", author: "Charles Darwin"}
+    - {title: "The Man Who Fed the World", author: "Leon Hesser"}
+    - {title: "Beau Brummell", author: "Ian Kelly"}
+    - {title: "Multatuli", author: "Dik van der Meulen"}
+    - {title: "Koning Willem III", author: "Dik van der Meulen"}
+    - {title: "De Bourgondiërs", author: "Bart Van Loo"}
+    - {title: "De graanrepubliek", author: "Frank Westerman"}
+    - {title: "De boekhandel van de wereld", author: "Andrew Pettegree & Arthur der Weduwen"}
+    - {title: "De gang naar Canossa", author: "Tom Holland"}
+    - {title: "De Lage Landen"}
+    - {title: "Zwartboek Oranje"}
+    - {title: "Kerken van goud, dominees van hout"}
+    - {title: "Het visioen van Constantijn"}
+    - {title: "De nazi-leerling"}
+    - {title: "Tastes of Paradise", author: "Wolfgang Schivelbusch"}
+    - {title: "Alternatives to Appeasement"}
+    - {title: "Een eeuw van licht"}
+
+- theme: Science & Nature
+  books:
+    - {title: "The Rise and Reign of the Mammals", author: "Steve Brusatte"}
+    - {title: "Entangled Life", author: "Merlin Sheldrake"}
+    - {title: "An Immense World", author: "Ed Yong"}
+    - {title: "Empire of Ants", author: "Susanne Foitzik & Olaf Fritsche"}
+    - {title: "Pilgrim at Tinker Creek", author: "Annie Dillard"}
+    - {title: "The Natural History of Selborne", author: "Gilbert White"}
+    - {title: "Remarkable Trees of the World", author: "Thomas Pakenham"}
+    - {title: "Nature: An Economic History", author: "Geerat Vermeij"}
+    - {title: "The Major Transitions in Evolution", author: "John Maynard Smith & Eörs Szathmáry"}
+    - {title: "The Genesis Quest", author: "Michael Marshall"}
+    - {title: "Oxygen", author: "Nick Lane"}
+    - {title: "Revolutions That Made the Earth", author: "Tim Lenton & Andrew Watson"}
+    - {title: "Lucky Planet", author: "David Waltham"}
+    - {title: "Timefulness", author: "Marcia Bjornerud"}
+    - {title: "Life as No One Knows It", author: "Sara Imari Walker"}
+    - {title: "The Ascent of Information", author: "Caleb Scharf"}
+    - {title: "The Story of the Human Body", author: "Daniel Lieberman"}
+    - {title: "The Body: A Guide for Occupants", author: "Bill Bryson"}
+    - {title: "The Brain", author: "David Eagleman"}
+    - {title: "Models of the Mind", author: "Grace Lindsay"}
+    - {title: "The Origin of Consciousness in the Breakdown of the Bicameral Mind", author: "Julian Jaynes"}
+    - {title: "The World Behind the World", author: "Erik Hoel"}
+    - {title: "De bacterie en het brein", author: "Iris Sommer"}
+    - {title: "Why We Sleep", author: "Matthew Walker"}
+    - {title: "Lifespan", author: "David Sinclair"}
+    - {title: "Blueprint", author: "Robert Plomin"}
+    - {title: "De reis van onze genen", author: "Johannes Krause & Thomas Trappe"}
+    - {title: "The Double Helix", author: "James Watson"}
+    - {title: "The Code Breaker", author: "Walter Isaacson"}
+    - {title: "Regenesis: How Synthetic Biology Will Reinvent Nature", author: "George Church & Ed Regis"}
+    - {title: "Biotechnology for Beginners", author: "Reinhard Renneberg"}
+    - {title: "The Good Virus", author: "Tom Ireland"}
+    - {title: "The Demon Under the Microscope", author: "Thomas Hager"}
+    - {title: "The Fevers of Reason", author: "Gerald Weissmann"}
+    - {title: "Apollo's Arrow", author: "Nicholas Christakis"}
+    - {title: "The Feynman Lectures on Physics", author: "Richard Feynman"}
+    - {title: "Six Not-So-Easy Pieces", author: "Richard Feynman"}
+    - {title: "Understanding Physics", author: "Isaac Asimov"}
+    - {title: "The Road to Reality", author: "Roger Penrose"}
+    - {title: "Fundamentals", author: "Frank Wilczek"}
+    - {title: "The Order of Time", author: "Carlo Rovelli"}
+    - {title: "Helgoland", author: "Carlo Rovelli"}
+    - {title: "There Are Places in the World Where Rules Are Less Important Than Kindness", author: "Carlo Rovelli"}
+    - {title: "The Janus Point", author: "Julian Barbour"}
+    - {title: "Until the End of Time", author: "Brian Greene"}
+    - {title: "The World According to Physics", author: "Jim Al-Khalili"}
+    - {title: "Philosophy of Physics", author: "David Wallace"}
+    - {title: "In Search of Schrödinger's Cat", author: "John Gribbin"}
+    - {title: "The Scientists", author: "John Gribbin"}
+    - {title: "Order Out of Chaos", author: "Ilya Prigogine & Isabelle Stengers"}
+    - {title: "Fermat's Last Theorem", author: "Simon Singh"}
+    - {title: "The Art of Statistics", author: "David Spiegelhalter"}
+    - {title: "How to Make the World Add Up", author: "Tim Harford"}
+    - {title: "The Data Detective", author: "Tim Harford"}
+    - {title: "How to Read Numbers", author: "Tom & David Chivers"}
+    - {title: "Calling Bullshit", author: "Carl Bergstrom & Jevin West"}
+    - {title: "Numbers Don't Lie", author: "Vaclav Smil"}
+    - {title: "The Alchemy of Us", author: "Ainissa Ramirez"}
+    - {title: "Rust", author: "Jonathan Waldman"}
+    - {title: "The Perfectionists", author: "Simon Winchester"}
+    - {title: "The Things We Make", author: "Bill Hammack"}
+    - {title: "The Way Things Work", author: "David Macaulay"}
+    - {title: "The Art of Doing Science and Engineering", author: "Richard Hamming"}
+    - {title: "The Golden Book of Chemistry Experiments", author: "Robert Brent"}
+    - {title: "The Bathysphere Book", author: "Brad Fox"}
+    - {title: "Passport to Magonia", author: "Jacques Vallée"}
+    - {title: "The Science of Free Will"}
+    - {title: "Oerland"}
+    - {title: "De poepdokter"}
+
+- theme: Space
+  books:
+    - {title: "The Case for Space", author: "Robert Zubrin"}
+    - {title: "Reentry", author: "Eric Berger"}
+    - {title: "When the Heavens Went on Sale", author: "Ashlee Vance"}
+    - {title: "A Man on the Moon", author: "Andrew Chaikin"}
+    - {title: "Rocket Men", author: "Robert Kurson"}
+    - {title: "One Giant Leap", author: "Charles Fishman"}
+    - {title: "Apollo Remastered", author: "Andy Saunders"}
+    - {title: "The Moon", author: "Oliver Morton"}
+    - {title: "Mars: Our Future on the Red Planet", author: "Leonard David"}
+    - {title: "Asteroids", author: "Martin Elvis"}
+    - {title: "Alien Oceans", author: "Kevin Peter Hand"}
+    - {title: "The Planet Factory", author: "Elizabeth Tasker"}
+    - {title: "One in Ten Billion Earths", author: "Karel Schrijver"}
+    - {title: "Light of the Stars", author: "Adam Frank"}
+    - {title: "Extraterrestrial", author: "Avi Loeb"}
+    - {title: "The Eureka Manifesto", author: "Yuri Milner"}
+    - {title: "Galaxies", author: "David Eicher"}
+    - {title: "Mars City States"}
+
+- theme: Technology & AI
+  books:
+    - {title: "The Singularity Is Nearer", author: "Ray Kurzweil"}
+    - {title: "The Scaling Era", author: "Dwarkesh Patel"}
+    - {title: "A Thousand Brains", author: "Jeff Hawkins"}
+    - {title: "The AI Does Not Hate You", author: "Tom Chivers"}
+    - {title: "Rebooting AI", author: "Gary Marcus & Ernest Davis"}
+    - {title: "AI Superpowers", author: "Kai-Fu Lee"}
+    - {title: "AI: Unexplainable, Unpredictable, Uncontrollable", author: "Roman Yampolskiy"}
+    - {title: "When Computers Can Think", author: "Anthony Berglas"}
+    - {title: "God, Human, Animal, Machine", author: "Meghan O'Gieblyn"}
+    - {title: "12 Bytes", author: "Jeanette Winterson"}
+    - {title: "Brave New Words", author: "Salman Khan"}
+    - {title: "Exponential", author: "Azeem Azhar"}
+    - {title: "Darwin Among the Machines", author: "George Dyson"}
+    - {title: "Analogia", author: "George Dyson"}
+    - {title: "The Dream Machine", author: "M. Mitchell Waldrop"}
+    - {title: "The Friendly Orange Glow", author: "Brian Dear"}
+    - {title: "The Pentagon's Brain", author: "Annie Jacobsen"}
+    - {title: "SAM", author: "Jonathan Waldman"}
+    - {title: "The Game", author: "Alessandro Baricco"}
+    - {title: "The Hype Machine", author: "Sinan Aral"}
+    - {title: "An Ugly Truth", author: "Sheera Frenkel & Cecilia Kang"}
+    - {title: "Tools and Weapons", author: "Brad Smith"}
+    - {title: "Reset", author: "Ronald Deibert"}
+    - {title: "Ik weet je wachtwoord", author: "Daniël Verlaan"}
+    - {title: "Concorde: New Shape in the Sky", author: "Kenneth Owen"}
+    - {title: "High Speed Dreams", author: "Erik Conway"}
+
+- theme: Environment, Energy & Climate
+  books:
+    - {title: "Feral", author: "George Monbiot"}
+    - {title: "The Vanishing Face of Gaia", author: "James Lovelock"}
+    - {title: "The Revenge of Gaia", author: "James Lovelock"}
+    - {title: "Homage to Gaia", author: "James Lovelock"}
+    - {title: "A Life on Our Planet", author: "David Attenborough"}
+    - {title: "Our Final Warning", author: "Mark Lynas"}
+    - {title: "The Uninhabitable Earth", author: "David Wallace-Wells"}
+    - {title: "The Future We Choose", author: "Christiana Figueres & Tom Rivett-Carnac"}
+    - {title: "What We Know About Climate Change", author: "Kerry Emanuel"}
+    - {title: "What We Need to Do Now", author: "Chris Goodall"}
+    - {title: "Speed & Scale", author: "John Doerr"}
+    - {title: "Solar Power Finance Without the Jargon", author: "Jenny Chase"}
+    - {title: "How Bad Are Bananas?", author: "Mike Berners-Lee"}
+    - {title: "The Last Generation", author: "Fred Pearce"}
+    - {title: "Carbon Zero", author: "Alex Steffen"}
+    - {title: "The Conservation Revolution", author: "Bram Büscher & Robert Fletcher"}
+    - {title: "Growing a Revolution", author: "David Montgomery"}
+    - {title: "Second Nature", author: "Michael Pollan"}
+    - {title: "Hoe gaan we dit uitleggen", author: "Jelmer Mommers"}
+    - {title: "Zeven vragen over bos en klimaat"}
+    - {title: "Small Gases, Big Effect"}
+
+- theme: Food, Health & Veganism
+  books:
+    - {title: "Outlive", author: "Peter Attia"}
+    - {title: "Endure", author: "Alex Hutchinson"}
+    - {title: "Hungry City", author: "Carolyn Steel"}
+    - {title: "The Third Plate", author: "Dan Barber"}
+    - {title: "Food Politics", author: "Marion Nestle"}
+    - {title: "Stuffed and Starved", author: "Raj Patel"}
+    - {title: "Cuisine and Empire", author: "Rachel Laudan"}
+    - {title: "Invitation to a Banquet", author: "Fuchsia Dunlop"}
+    - {title: "The Dorito Effect", author: "Mark Schatzker"}
+    - {title: "Natural", author: "Alan Levinovitz"}
+    - {title: "Technically Food", author: "Larissa Zimberoff"}
+    - {title: "Clean Meat", author: "Paul Shapiro"}
+    - {title: "Billion Dollar Burger", author: "Chase Purdy"}
+    - {title: "Moo's Law", author: "Jim Mellon"}
+    - {title: "Plant Factory", author: "Toyoki Kozai"}
+    - {title: "Feeding Everyone No Matter What", author: "David Denkenberger & Joshua Pearce"}
+    - {title: "Dominion: The Power of Man, the Suffering of Animals", author: "Matthew Scully"}
+    - {title: "How to Love Animals", author: "Henry Mance"}
+    - {title: "Onder de beesten", author: "Roel Binnendijk"}
+    - {title: "De mens is een plofkip"}
+    - {title: "Well Fed"}
+
+- theme: Cookbooks
+  books:
+    - {title: "Cool Beans", author: "Joe Yonan"}
+    - {title: "Heilig boontje", author: "Joeri Veul"}
+    - {title: "Bold Beans"}
+    - {title: "Briljante bonen"}
+    - {title: "Banging Beans"}
+    - {title: "Bonen!"}
+    - {title: "Vegetable Kingdom", author: "Bryant Terry"}
+    - {title: "Vegan Soul Food"}
+    - {title: "One: Pot, Pan, Planet", author: "Anna Jones"}
+    - {title: "Greenfeast", author: "Nigel Slater"}
+    - {title: "Love Real Food", author: "Kathryne Taylor"}
+    - {title: "The Happy Pear: Vegan Cooking for Everyone", author: "David & Stephen Flynn"}
+    - {title: "The Curry Guy Veggie", author: "Dan Toombs"}
+    - {title: "De bijbel van de Indiase keuken"}
+    - {title: "Meat Free Mexican"}
+    - {title: "Vegan East", author: "Milou van der Will"}
+    - {title: "Plantaardig"}
+    - {title: "De vegetarische slager", author: "Jaap Korteweg & Niko Koffeman"}
+    - {title: "The Noma Guide to Fermentation", author: "René Redzepi & David Zilber"}
+    - {title: "The Art of Fermentation", author: "Sandor Katz"}
+    - {title: "Verrot lekker"}
+    - {title: "Nose to Tail Eating", author: "Fergus Henderson"}
+    - {title: "Vis uit blik"}
+
+- theme: Psychology & Self-Improvement
+  books:
+    - {title: "The Master and His Emissary", author: "Iain McGilchrist"}
+    - {title: "The Elephant in the Brain", author: "Kevin Simler & Robin Hanson"}
+    - {title: "The Molecule of More", author: "Daniel Lieberman & Michael Long"}
+    - {title: "The Body Keeps the Score", author: "Bessel van der Kolk"}
+    - {title: "Lost Connections", author: "Johann Hari"}
+    - {title: "I Don't Want to Talk About It", author: "Terrence Real"}
+    - {title: "Jung: A Very Short Introduction", author: "Anthony Stevens"}
+    - {title: "Mindset", author: "Carol Dweck"}
+    - {title: "Flow", author: "Mihaly Csikszentmihalyi"}
+    - {title: "Peak", author: "Anders Ericsson & Robert Pool"}
+    - {title: "Drive", author: "Daniel Pink"}
+    - {title: "Quiet", author: "Susan Cain"}
+    - {title: "The Upside of Stress", author: "Kelly McGonigal"}
+    - {title: "The Upside of Your Dark Side", author: "Todd Kashdan & Robert Biswas-Diener"}
+    - {title: "The Scout Mindset", author: "Julia Galef"}
+    - {title: "Superforecasting", author: "Philip Tetlock & Dan Gardner"}
+    - {title: "Thinking in Bets", author: "Annie Duke"}
+    - {title: "The Biggest Bluff", author: "Maria Konnikova"}
+    - {title: "Rationality", author: "Steven Pinker"}
+    - {title: "Mental Immunity", author: "Andy Norman"}
+    - {title: "The Great Mental Models", author: "Shane Parrish"}
+    - {title: "Lateral Thinking", author: "Edward de Bono"}
+    - {title: "Insight", author: "Tasha Eurich"}
+    - {title: "The Extended Mind", author: "Annie Murphy Paul"}
+    - {title: "Attention Span", author: "Gloria Mark"}
+    - {title: "The Art of Learning", author: "Josh Waitzkin"}
+    - {title: "Ultralearning", author: "Scott Young"}
+    - {title: "The Mind Map Book", author: "Tony Buzan"}
+    - {title: "Nooit meer de weg kwijt in je brein", author: "De Argumentenfabriek"}
+    - {title: "Building a Second Brain", author: "Tiago Forte"}
+    - {title: "Meditations for Mortals", author: "Oliver Burkeman"}
+    - {title: "From Strength to Strength", author: "Arthur C. Brooks"}
+    - {title: "The Meaning of Your Life", author: "Arthur C. Brooks"}
+    - {title: "The Second Mountain", author: "David Brooks"}
+    - {title: "Ego Is the Enemy", author: "Ryan Holiday"}
+    - {title: "Stillness Is the Key", author: "Ryan Holiday"}
+    - {title: "Essentialism", author: "Greg McKeown"}
+    - {title: "Slow Productivity", author: "Cal Newport"}
+    - {title: "A World Without Email", author: "Cal Newport"}
+    - {title: "Indistractable", author: "Nir Eyal"}
+    - {title: "Rest", author: "Alex Soojung-Kim Pang"}
+    - {title: "How to Do Nothing", author: "Jenny Odell"}
+    - {title: "Stop Reading the News", author: "Rolf Dobelli"}
+    - {title: "The Comfort Crisis", author: "Michael Easter"}
+    - {title: "Do Hard Things", author: "Steve Magness"}
+    - {title: "Can't Hurt Me", author: "David Goggins"}
+    - {title: "The Power of Fun", author: "Catherine Price"}
+    - {title: "SuperBetter", author: "Jane McGonigal"}
+    - {title: "The Kaizen Way", author: "Robert Maurer"}
+    - {title: "Triggers", author: "Marshall Goldsmith"}
+    - {title: "The Motivation Hacker", author: "Nick Winter"}
+    - {title: "The Miracle Morning", author: "Hal Elrod"}
+    - {title: "Buy Back Your Time", author: "Dan Martell"}
+    - {title: "Mastery", author: "Robert Greene"}
+    - {title: "The 48 Laws of Power", author: "Robert Greene"}
+    - {title: "The Magic of Thinking Big", author: "David Schwartz"}
+    - {title: "Tools of Titans", author: "Tim Ferriss"}
+    - {title: "Tribe of Mentors", author: "Tim Ferriss"}
+    - {title: "The Almanack of Naval Ravikant", author: "Eric Jorgenson"}
+    - {title: "Excellent Advice for Living", author: "Kevin Kelly"}
+    - {title: "The Artist's Way", author: "Julia Cameron"}
+    - {title: "The Creative Habit", author: "Twyla Tharp"}
+    - {title: "Keep Going", author: "Austin Kleon"}
+    - {title: "The Way of Integrity", author: "Martha Beck"}
+    - {title: "How I Found Freedom in an Unfree World", author: "Harry Browne"}
+    - {title: "The Paradoxical Commandments", author: "Kent M. Keith"}
+    - {title: "Option B", author: "Sheryl Sandberg & Adam Grant"}
+    - {title: "How to Stay Sane", author: "Philippa Perry"}
+    - {title: "Nonviolent Communication", author: "Marshall Rosenberg"}
+    - {title: "Difficult Conversations", author: "Douglas Stone, Bruce Patton & Sheila Heen"}
+    - {title: "Getting to Yes", author: "Roger Fisher & William Ury"}
+    - {title: "Come as You Are", author: "Emily Nagoski"}
+    - {title: "Mating in Captivity", author: "Esther Perel"}
+    - {title: "Couple Skills", author: "Matthew McKay, Patrick Fanning & Kim Paleg"}
+    - {title: "Verslaafd aan liefde", author: "Jan Geurtz"}
+    - {title: "The Way Out", author: "Alan Gordon"}
+    - {title: "The Mindbody Prescription", author: "John E. Sarno"}
+    - {title: "The Art of Making Memories", author: "Meik Wiking"}
+    - {title: "The More of Less", author: "Joshua Becker"}
+    - {title: "The Minimalist Home", author: "Joshua Becker"}
+    - {title: "The Longing for Less", author: "Kyle Chayka"}
+    - {title: "Ultralight", author: "Leo Babauta"}
+    - {title: "Gezond verstand", author: "Dennis Storm"}
+    - {title: "Leef meer, denk minder"}
+    - {title: "Superkrachten voor je hoofd"}
+    - {title: "Hoe vind je zelf dat het gaat?"}
+    - {title: "Het leven is te kort om op kantoor te zitten"}
+    - {title: "De geluksroute"}
+
+- theme: Meditation, Spirituality & Psychedelics
+  books:
+    - {title: "Waking Up", author: "Sam Harris"}
+    - {title: "Why Buddhism Is True", author: "Robert Wright"}
+    - {title: "Buddhism Without Beliefs", author: "Stephen Batchelor"}
+    - {title: "After Buddhism", author: "Stephen Batchelor"}
+    - {title: "Seeking the Heart of Wisdom", author: "Joseph Goldstein & Jack Kornfield"}
+    - {title: "Radical Acceptance", author: "Tara Brach"}
+    - {title: "When Things Fall Apart", author: "Pema Chödrön"}
+    - {title: "The Miracle of Mindfulness", author: "Thich Nhat Hanh"}
+    - {title: "Food for the Heart", author: "Ajahn Chah"}
+    - {title: "Already Free", author: "Bruce Tift"}
+    - {title: "One Blade of Grass", author: "Henry Shukman"}
+    - {title: "A Buddhist on Death Row", author: "David Sheff"}
+    - {title: "On Having No Head", author: "Douglas Harding"}
+    - {title: "Awareness", author: "Anthony de Mello"}
+    - {title: "An Introduction to Zen Buddhism", author: "D.T. Suzuki"}
+    - {title: "The Psychology of Kundalini Yoga", author: "C.G. Jung"}
+    - {title: "Autobiography of a Yogi", author: "Paramahansa Yogananda"}
+    - {title: "Tao Te Ching", author: "Lao Tzu, translated by Stephen Mitchell"}
+    - {title: "The Tao of Physics", author: "Fritjof Capra"}
+    - {title: "The Great Work of Your Life", author: "Stephen Cope"}
+    - {title: "Een levensregel voor beginners"}
+    - {title: "Verlichting voor luie mensen"}
+    - {title: "Sanity and Sainthood"}
+    - {title: "The Art of Losing Control", author: "Jules Evans"}
+    - {title: "High Weirdness", author: "Erik Davis"}
+    - {title: "PiHKAL and TiHKAL", author: "Alexander & Ann Shulgin"}
+    - {title: "Psychonauts", author: "Mike Jay"}
+    - {title: "Psychedelic Wisdom", author: "Richard Louis Miller"}
+    - {title: "The Immortality Key", author: "Brian Muraresku"}
+    - {title: "Breaking Open the Head", author: "Daniel Pinchbeck"}
+    - {title: "The Brotherhood of the Screaming Abyss", author: "Dennis McKenna"}
+    - {title: "Tales of a Shaman's Apprentice", author: "Mark Plotkin"}
+    - {title: "A Really Good Day", author: "Ayelet Waldman"}
+
+- theme: Philosophy & Religion
+  books:
+    - {title: "Reasons and Persons", author: "Derek Parfit"}
+    - {title: "Parfit: A Philosopher and His Mission to Save Morality", author: "David Edmonds"}
+    - {title: "Moral Uncertainty", author: "William MacAskill, Krister Bykvist & Toby Ord"}
+    - {title: "Deep Utopia", author: "Nick Bostrom"}
+    - {title: "The Hedonistic Imperative", author: "David Pearce"}
+    - {title: "The Feeling of Value", author: "Sharon Hewitt Rawlette"}
+    - {title: "The Tango of Ethics", author: "Jean Kazez", note: "Recommended by Tobias Leenaert."}
+    - {title: "Zoopolis", author: "Sue Donaldson & Will Kymlicka"}
+    - {title: "Goed bedoeld", author: "Stijn Bruers"}
+    - {title: "Manifesto for a Moral Revolution", author: "Jacqueline Novogratz"}
+    - {title: "The Complete Essays", author: "Michel de Montaigne"}
+    - {title: "Meditations", author: "Marcus Aurelius"}
+    - {title: "On the Shortness of Life", author: "Seneca"}
+    - {title: "The Art of Worldly Wisdom", author: "Baltasar Gracián"}
+    - {title: "Wisdom Takes Work", author: "Ryan Holiday"}
+    - {title: "The Great Guide", author: "Julian Baggini"}
+    - {title: "On Bentham and Coleridge", author: "John Stuart Mill"}
+    - {title: "The Myth of the Framework", author: "Karl Popper"}
+    - {title: "Russian Thinkers", author: "Isaiah Berlin"}
+    - {title: "The Russian Cosmists", author: "George M. Young"}
+    - {title: "The Struggle with the Daemon", author: "Stefan Zweig"}
+    - {title: "The Treason of the Intellectuals", author: "Julien Benda"}
+    - {title: "This Life", author: "Martin Hägglund"}
+    - {title: "The Mattering Instinct", author: "Rebecca Newberger Goldstein"}
+    - {title: "The Listening Society", author: "Hanzi Freinacht"}
+    - {title: "Shop Class as Soulcraft", author: "Matthew Crawford"}
+    - {title: "The Prophet", author: "Kahlil Gibran"}
+    - {title: "Fanged Noumena", author: "Nick Land"}
+    - {title: "The Thirst for Annihilation", author: "Nick Land"}
+    - {title: "Outgrowing God", author: "Richard Dawkins"}
+    - {title: "How Religion Evolved", author: "Robin Dunbar"}
+    - {title: "The Quakers: A Very Short Introduction", author: "Pink Dandelion"}
+    - {title: "The Philosophy of Pleasure"}
+
+- theme: Money & Finance
+  books:
+    - {title: "Pathfinders", author: "J.L. Collins"}
+    - {title: "Your Money or Your Life", author: "Vicki Robin & Joe Dominguez"}
+    - {title: "The Little Book of Common Sense Investing", author: "John Bogle"}
+    - {title: "A Random Walk Down Wall Street", author: "Burton Malkiel"}
+    - {title: "The Intelligent Investor", author: "Benjamin Graham"}
+    - {title: "The Little Book That Beats the Market", author: "Joel Greenblatt"}
+    - {title: "The Snowball", author: "Alice Schroeder"}
+    - {title: "Poor Charlie's Almanack", author: "Charlie Munger"}
+    - {title: "The Fund", author: "Rob Copeland"}
+    - {title: "The Power Law", author: "Sebastian Mallaby"}
+    - {title: "On the Edge", author: "Nate Silver"}
+    - {title: "Investment Banking Explained", author: "Michel Fleuriet"}
+    - {title: "Toward Rational Exuberance", author: "B. Mark Smith"}
+    - {title: "Boom and Bust", author: "William Quinn & John Turner"}
+    - {title: "When Money Dies", author: "Adam Fergusson"}
+    - {title: "Debt: The First 5,000 Years", author: "David Graeber"}
+    - {title: "The Reckoning", author: "Jacob Soll"}
+    - {title: "The Deficit Myth", author: "Stephanie Kelton"}
+    - {title: "The Great Demographic Reversal", author: "Charles Goodhart & Manoj Pradhan"}
+    - {title: "The Land Trap", author: "Mike Bird"}
+    - {title: "How to Speak Money", author: "John Lanchester"}
+    - {title: "The Age of Uncertainty", author: "John Kenneth Galbraith"}
+    - {title: "You Need a Budget", author: "Jesse Mecham"}
+    - {title: "Ze hebben het niet zien komen", author: "Jesse Frederik"}
+    - {title: "Miljonair met een gewone baan"}
+    - {title: "Slapend rijk"}
+    - {title: "De schitterende eenvoud van indexbeleggen"}
+    - {title: "Ontspoord kapitalisme"}
+    - {title: "Geld. Wat is het, wat doet het, waar komt het vandaan"}
+
+- theme: Business, Startups & Leadership
+  books:
+    - {title: "7 Powers", author: "Hamilton Helmer"}
+    - {title: "Loonshots", author: "Safi Bahcall"}
+    - {title: "Talent", author: "Tyler Cowen & Daniel Gross"}
+    - {title: "High Growth Handbook", author: "Elad Gil"}
+    - {title: "No Rules Rules", author: "Reed Hastings & Erin Meyer"}
+    - {title: "Working Backwards", author: "Colin Bryar & Bill Carr"}
+    - {title: "How Big Things Get Done", author: "Bent Flyvbjerg & Dan Gardner"}
+    - {title: "The Contrarian", author: "Max Chafkin"}
+    - {title: "Power Play", author: "Tim Higgins"}
+    - {title: "The Upstarts", author: "Brad Stone"}
+    - {title: "Elon Musk in His Own Words"}
+    - {title: "Smart People Should Build Things", author: "Andrew Yang"}
+    - {title: "The Start-up of You", author: "Reid Hoffman & Ben Casnocha"}
+    - {title: "Getting Real", author: "37signals"}
+    - {title: "Hooked", author: "Nir Eyal"}
+    - {title: "Moneyball", author: "Michael Lewis"}
+    - {title: "Extreme Ownership", author: "Jocko Willink & Leif Babin"}
+    - {title: "It's Your Ship", author: "Michael Abrashoff"}
+    - {title: "Radical Candor", author: "Kim Scott"}
+    - {title: "Leadership and Self-Deception", author: "The Arbinger Institute"}
+    - {title: "The One Minute Manager", author: "Ken Blanchard & Spencer Johnson"}
+    - {title: "Why CEOs Fail", author: "David Dotlich & Peter Cairo"}
+    - {title: "Mastering the Rockefeller Habits", author: "Verne Harnish"}
+    - {title: "The Goal", author: "Eliyahu Goldratt"}
+    - {title: "Scrum", author: "Jeff Sutherland"}
+    - {title: "How to Measure Anything", author: "Douglas Hubbard"}
+    - {title: "Work with Source", author: "Tom Nixon"}
+    - {title: "You Can Negotiate Anything", author: "Herb Cohen"}
+    - {title: "Power to Compete", author: "Hiroshi & Ryoichi Mikitani"}
+    - {title: "Purple Cow", author: "Seth Godin"}
+    - {title: "Linchpin", author: "Seth Godin"}
+    - {title: "The 22 Immutable Laws of Marketing", author: "Al Ries & Jack Trout"}
+    - {title: "Confessions of an Advertising Man", author: "David Ogilvy"}
+    - {title: "Hegarty on Advertising", author: "John Hegarty"}
+
+- theme: Memoirs, Travel & Adventure
+  books:
+    - {title: "The Snow Leopard", author: "Peter Matthiessen"}
+    - {title: "The Songlines", author: "Bruce Chatwin"}
+    - {title: "A Time to Keep Silence", author: "Patrick Leigh Fermor"}
+    - {title: "The Traveller's Tree", author: "Patrick Leigh Fermor"}
+    - {title: "Old Calabria", author: "Norman Douglas"}
+    - {title: "Trieste and the Meaning of Nowhere", author: "Jan Morris"}
+    - {title: "Full Tilt", author: "Dervla Murphy"}
+    - {title: "The Old Patagonian Express", author: "Paul Theroux"}
+    - {title: "The Places in Between", author: "Rory Stewart"}
+    - {title: "Notes from a Small Island", author: "Bill Bryson"}
+    - {title: "Out of Africa", author: "Karen Blixen"}
+    - {title: "Skeletons on the Zahara", author: "Dean King"}
+    - {title: "The Tiger", author: "John Vaillant"}
+    - {title: "The Mountains of My Life", author: "Walter Bonatti"}
+    - {title: "Beyond the Trees", author: "Adam Shoalts"}
+    - {title: "The Last Great Walk", author: "Wayne Curtis"}
+    - {title: "North", author: "Scott Jurek"}
+    - {title: "Trail Tested", author: "Justin Lichter"}
+    - {title: "Barbarian Days", author: "William Finnegan"}
+    - {title: "Crashing Through", author: "Robert Kurson"}
+    - {title: "Papillon", author: "Henri Charrière"}
+    - {title: "Storm of Steel", author: "Ernst Jünger"}
+    - {title: "De vergeten soldaat", author: "Guy Sajer"}
+    - {title: "Wing Leader", author: "Johnnie Johnson"}
+    - {title: "Black Elk Speaks", author: "Black Elk & John G. Neihardt"}
+    - {title: "Born Red", author: "Gao Yuan"}
+    - {title: "Free", author: "Lea Ypi"}
+    - {title: "Angela's Ashes", author: "Frank McCourt"}
+    - {title: "Langs overwoekerde paden", author: "Knut Hamsun"}
+    - {title: "Iers dagboek", author: "Benoîte Groult"}
+    - {title: "Journal", author: "Jules Renard"}
+    - {title: "A Carnival of Snackery", author: "David Sedaris"}
+    - {title: "The Electric Kool-Aid Acid Test", author: "Tom Wolfe"}
+    - {title: "Fear and Loathing on the Campaign Trail '72", author: "Hunter S. Thompson"}
+    - {title: "The Devil in the Kitchen", author: "Marco Pierre White"}
+    - {title: "A Rough Ride", author: "Paul Kimmage"}
+    - {title: "Open", author: "Andre Agassi"}
+    - {title: "Federer and Me", author: "William Skidelsky"}
+    - {title: "Maker of Patterns", author: "Freeman Dyson"}
+    - {title: "In Joy Still Felt", author: "Isaac Asimov"}
+    - {title: "Mijn Charleroi"}
+    - {title: "Amsterdam in 10.000 stappen"}
+
+- theme: Society, Politics & Economics
+  books:
+    - {title: "The Sovereign Individual", author: "James Dale Davidson & William Rees-Mogg"}
+    - {title: "The Managerial Revolution", author: "James Burnham"}
+    - {title: "Breakneck", author: "Dan Wang"}
+    - {title: "How Asia Works", author: "Joe Studwell"}
+    - {title: "Lee Kuan Yew: The Grand Master's Insights", author: "Graham Allison & Robert Blackwill"}
+    - {title: "Why Nothing Works", author: "Marc Dunkelman"}
+    - {title: "The Decadent Society", author: "Ross Douthat"}
+    - {title: "The Coming of Neo-Feudalism", author: "Joel Kotkin"}
+    - {title: "The Crisis of Democratic Capitalism", author: "Martin Wolf"}
+    - {title: "Good Economics for Hard Times", author: "Abhijit Banerjee & Esther Duflo"}
+    - {title: "Cogs and Monsters", author: "Diane Coyle"}
+    - {title: "The Economics of Belonging", author: "Martin Sandbu"}
+    - {title: "Capitalism and Its Critics", author: "John Cassidy"}
+    - {title: "Fully Automated Luxury Communism", author: "Aaron Bastani"}
+    - {title: "Gratis geld voor iedereen", author: "Rutger Bregman"}
+    - {title: "Democracy for Realists", author: "Christopher Achen & Larry Bartels"}
+    - {title: "The Myth of the Rational Voter", author: "Bryan Caplan"}
+    - {title: "The Case Against Education", author: "Bryan Caplan"}
+    - {title: "Democracy: The God That Failed", author: "Hans-Hermann Hoppe"}
+    - {title: "The Decline and Rise of Democracy", author: "David Stasavage"}
+    - {title: "The Semisovereign People", author: "E.E. Schattschneider"}
+    - {title: "Technocracy in America", author: "Parag Khanna"}
+    - {title: "Twilight of Democracy", author: "Anne Applebaum"}
+    - {title: "Nu is het aan ons", author: "Eva Rovers"}
+    - {title: "Why We're Polarized", author: "Ezra Klein"}
+    - {title: "Uncivil Agreement", author: "Lilliana Mason"}
+    - {title: "What's Our Problem?", author: "Tim Urban"}
+    - {title: "All Out War", author: "Tim Shipman"}
+    - {title: "Who Are We?", author: "Samuel Huntington"}
+    - {title: "The WEIRDest People in the World", author: "Joseph Henrich"}
+    - {title: "Rational Ritual", author: "Michael Suk-Young Chwe"}
+    - {title: "The Tyranny of Merit", author: "Michael Sandel"}
+    - {title: "Dream Hoarders", author: "Richard Reeves"}
+    - {title: "The Anxious Generation", author: "Jonathan Haidt"}
+    - {title: "Invisible Women", author: "Caroline Criado Perez"}
+    - {title: "We Should All Be Feminists", author: "Chimamanda Ngozi Adichie"}
+    - {title: "The Great Gender Divergence", author: "Alice Evans"}
+    - {title: "Chasing the Scream", author: "Johann Hari"}
+    - {title: "This Is an Uprising", author: "Mark & Paul Engler"}
+    - {title: "How Change Happens", author: "Cass Sunstein"}
+    - {title: "Hoe migratie echt werkt", author: "Hein de Haas"}
+    - {title: "Arrival City", author: "Doug Saunders"}
+    - {title: "European Spring", author: "Philippe Legrain"}
+    - {title: "Freiheit verteidigen", author: "Ralf Fücks"}
+    - {title: "Beter wordt het niet", author: "Caroline de Gruyter"}
+    - {title: "On Immunity", author: "Eula Biss"}
+    - {title: "Having and Being Had", author: "Eula Biss"}
+    - {title: "The One World Schoolhouse", author: "Salman Khan"}
+    - {title: "Land Is a Big Deal", author: "Lars Doucet"}
+    - {title: "Order Without Design", author: "Alain Bertaud"}
+    - {title: "Happy City", author: "Charles Montgomery"}
+    - {title: "Paved Paradise", author: "Henry Grabar"}
+    - {title: "De grote uitleg van Amsterdam"}
+    - {title: "Bouwen in Amsterdam"}
+    - {title: "Armoede uitgelegd aan mensen met geld"}
+    - {title: "Messy Jobs", author: "Luis Garicano"}
+    - {title: "Anger, Fear, Domination"}
+    - {title: "Building for Hope"}
+    - {title: "Let the People Rule"}
+    - {title: "De wederopstanding van China"}
+
+- theme: Progress, Innovation & Ideas
+  books:
+    - {title: "Enlightenment Now", author: "Steven Pinker"}
+    - {title: "Where Is My Flying Car?", author: "J. Storrs Hall"}
+    - {title: "Boom: Bubbles and the End of Stagnation", author: "Byrne Hobart & Tobias Huber"}
+    - {title: "The Conservative Futurist", author: "James Pethokoukis"}
+    - {title: "Stubborn Attachments", author: "Tyler Cowen"}
+    - {title: "Innovation and Its Enemies", author: "Calestous Juma"}
+    - {title: "Innovation in Real Places", author: "Dan Breznitz"}
+    - {title: "The Power of Creative Destruction", author: "Philippe Aghion, Céline Antonin & Simon Bunel"}
+    - {title: "Diffusion of Innovations", author: "Everett Rogers"}
+    - {title: "Introduction to Modern Economic Growth", author: "Daron Acemoglu"}
+    - {title: "The Origins of Efficiency", author: "Brian Potter"}
+    - {title: "Maintenance: Of Everything", author: "Stewart Brand"}
+    - {title: "The Box", author: "Marc Levinson"}
+    - {title: "The Shock of the Old", author: "David Edgerton"}
+    - {title: "Extra Life", author: "Steven Johnson"}
+    - {title: "Science, the Endless Frontier", author: "Vannevar Bush"}
+    - {title: "Scientific Freedom", author: "Donald Braben"}
+    - {title: "Paper Belt on Fire", author: "Michael Gibson"}
+    - {title: "The Anti-Catastrophe League", author: "Tom Ough"}
+    - {title: "Grand Futures", author: "Anders Sandberg"}
+    - {title: "How to Spend a Trillion Dollars", author: "Rowan Hooper"}
+    - {title: "This Could Be Our Future", author: "Yancey Strickler"}
+    - {title: "Operating Manual for Spaceship Earth", author: "R. Buckminster Fuller"}
+    - {title: "Figure It Out"}
+    - {title: "Building Optimism"}
+
+- theme: Writing & Communication
+  books:
+    - {title: "How to Take Smart Notes", author: "Sönke Ahrens"}
+    - {title: "Smart Brevity", author: "Jim VandeHei, Mike Allen & Roy Schwartz"}
+    - {title: "Writing That Works", author: "Kenneth Roman & Joel Raphaelson"}
+    - {title: "The Art and Craft of Feature Writing", author: "William Blundell"}
+    - {title: "Advertising Secrets of the Written Word", author: "Joseph Sugarman"}
+    - {title: "Words That Work", author: "Frank Luntz"}
+    - {title: "The Presentation Secrets of Steve Jobs", author: "Carmine Gallo"}
+    - {title: "Eight Words or Fewer"}
+    - {title: "The Content Machine", author: "Michael Bhaskar"}
+    - {title: "Serious Noticing", author: "James Wood"}
+    - {title: "Reader, Come Home", author: "Maryanne Wolf"}
+    - {title: "The Pleasures of Reading in an Age of Distraction", author: "Alan Jacobs"}
+    - {title: "The Library Book", author: "Susan Orlean"}
+    - {title: "Vijftien eeuwen Nederlandse taal", author: "Nicoline van der Sijs"}
+
+- theme: Art, Music & Culture
+  books:
+    - {title: "Ways of Seeing", author: "John Berger"}
+    - {title: "The Lives of the Artists", author: "Giorgio Vasari"}
+    - {title: "Reflections on the Imitation of Greek Works in Painting and Sculpture", author: "Johann Joachim Winckelmann"}
+    - {title: "Tiepolo Pink", author: "Roberto Calasso"}
+    - {title: "Vermeer", author: "Andrew Graham-Dixon"}
+    - {title: "Meetings with Remarkable Manuscripts", author: "Christopher de Hamel"}
+    - {title: "Duveen", author: "S.N. Behrman"}
+    - {title: "The Gift", author: "Lewis Hyde"}
+    - {title: "Fewer, Better Things", author: "Glenn Adamson"}
+    - {title: "Making Dystopia", author: "James Stevens Curl"}
+    - {title: "Life in the English Country House", author: "Mark Girouard"}
+    - {title: "The 99% Invisible City", author: "Roman Mars & Kurt Kohlstedt"}
+    - {title: "New Babylon", author: "Constant"}
+    - {title: "Vienna Secession"}
+    - {title: "Vanishing Asia"}
+    - {title: "The Monocle Guide to Better Living", author: "Monocle"}
+    - {title: "The Monocle Book of Japan", author: "Monocle"}
+    - {title: "The Rest Is Noise", author: "Alex Ross"}
+    - {title: "Wagnerism", author: "Alex Ross"}
+    - {title: "Franz Liszt", author: "Alan Walker"}
+
+- theme: Parenting & Children's Books
+  books:
+    - {title: "The Orchid and the Dandelion", author: "W. Thomas Boyce", note: "Recommended by Philippa Perry."}
+    - {title: "Cribsheet", author: "Emily Oster"}
+    - {title: "Clutterfree with Kids", author: "Joshua Becker"}
+    - {title: "Temperamentvolle kinderen"}
+    - {title: "Wild Days", author: "Fiona Danks & Jo Schofield"}
+    - {title: "Tom's Midnight Garden", author: "Philippa Pearce"}
+    - {title: "On the Day You Were Born", author: "Debra Frasier"}
+    - {title: "Twenty Thousand Leagues Under the Sea", author: "Jules Verne"}
+    - {title: "Reinaert de vos"}
+    - {title: "Kinderen van moeder aarde"}
+    - {title: "Tweedehands encyclopedie voor de jeugd"}
