@@ -7,7 +7,7 @@ title: Books — Pepijn Vloemans
 
 # Books
 
-Every book I've reviewed since 2013, organised by theme. ★ = book of the year.
+Every book I've reviewed since 2013, organised by theme. ★ = book of the year. Still on the pile: [To Read](/te-lezen.html).
 
 ## Book of the Year
 

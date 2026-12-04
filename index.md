@@ -10,7 +10,7 @@ title: Pepijn Vloemans
 - Startup storyteller. Worked at [Fastned](https://fastned.nl) and [Farmless](https://pepijn.substack.com/p/my-time-at-farmless-the-insanely) and helps (founders of) hardware startups write better
 - Maintains a list of the [most ambitious European hardware startups](https://hardli.st)
 - Likes to visit severely underrated countries (such as Somaliland, Sudan, Eritrea, Yemen and Djibouti)
-- [Reads books and writes mini reviews](/boeken.html)
+- [Reads books and writes mini reviews](/boeken.html), with a [to-read pile](/te-lezen.html)
 - Founded the [Geefrevolutie](https://geefrevolutie.nl) to popularise the idea of effective giving using charity evaluators (as opposed to traditional charity fundraising which is decoupled from actual success of the charity)
 - Maintains a [list of beautiful Dutch words](/woorden.html)
 - [Official credentials](https://www.linkedin.com/in/pepijnvloemans/)
