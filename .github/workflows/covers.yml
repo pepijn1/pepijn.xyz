@@ -1,0 +1,19 @@
+name: Fetch book covers
+on:
+  workflow_dispatch:
+  push:
+    paths: ['_data/to_read.yml', 'scripts/fetch_covers.py', '.github/workflows/covers.yml']
+permissions:
+  contents: write
+jobs:
+  covers:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install pyyaml && python scripts/fetch_covers.py
+      - name: Commit covers
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add _data/covers.json
+          git diff --cached --quiet || (git commit -m "Add covers for to-read books" && git push)
